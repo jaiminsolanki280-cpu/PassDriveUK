@@ -64,11 +64,18 @@ useEffect(() => {
         <section id="home" className="relative flex min-h-[760px] items-center overflow-hidden bg-[#082F2B] md:min-h-[850px]">
 
           <div className="absolute inset-0">
-            <img
-              src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=2200&q=90"
-              alt="Luxury sports car on a scenic road"
-              className="h-full w-full object-cover object-center opacity-45"
-            />
+            <video
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              poster="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=2200&q=90"
+              aria-hidden="true"
+              className="h-full w-full object-cover object-center opacity-50"
+            >
+              <source src="/videos/driving-hero.mp4" type="video/mp4" />
+            </video>
 
             <div className="absolute inset-0 bg-gradient-to-r from-[#061F1D] via-[#082F2B]/80 to-[#082F2B]/20" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#082F2B] via-transparent to-[#082F2B]/30" />
